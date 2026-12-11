@@ -6,3 +6,7 @@ __pycache__
 .opencode/
 opencode.json
 agents.md
+graphify-out/
+
+# Archive folders stay on the PC only
+archive/
