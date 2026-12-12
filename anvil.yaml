@@ -11,7 +11,7 @@ native_deps: null
 package_name: mb_4_ecom_app2
 runtime_options:
   client_version: '3'
-  server_spec: {base: python310-minimal}
+  server_spec: {base: python314}
   version: 3
 services:
 - client_config: {}
