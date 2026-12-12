@@ -4,6 +4,9 @@ dependencies:
   dep_id: dep_lin1x4oec0ytd
   resolution_hints: {app_id: 4UK6WHQ6UX7AKELK, name: Material 3 Theme, package_name: m3}
   version: {version_tag: v1.2.6}
+- dep_id: dep_cctovufi0wbxw
+  resolution_hints: {app_id: UGGJBAZUZ74XZ7VU, name: m3-custom-theme, package_name: m3}
+  version: {branch: master}
 name: mb-4-ecom-app2
 native_deps: null
 package_name: mb_4_ecom_app2
