@@ -1,15 +1,17 @@
 allow_embedding: false
 dependencies:
-- config: {}
-  dep_id: dep_lin1x4oec0ytd
-  resolution_hints: {app_id: 4UK6WHQ6UX7AKELK, name: Material 3 Theme, package_name: m3}
-  version: {version_tag: v1.2.6}
+- dep_id: dep_cctovufi0wbxw
+  resolution_hints: {app_id: UGGJBAZUZ74XZ7VU, name: m3-custom-theme, package_name: m3}
+  version: {branch: master}
+- dep_id: dep_66vgmqnt25snba
+  resolution_hints: {app_id: 3PIDO5P3H4VPEMPL, name: routing, package_name: routing}
+  version: {version_tag: v0.7.0}
 name: mb-4-ecom-app2
 native_deps: null
 package_name: mb_4_ecom_app2
 runtime_options:
   client_version: '3'
-  server_spec: {base: python310-minimal}
+  server_spec: {base: python314}
   version: 3
 services:
 - client_config: {}
